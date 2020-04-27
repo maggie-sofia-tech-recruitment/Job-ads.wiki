@@ -1,5 +1,8 @@
 Welcome to the Job-ads wiki!
 
+
+FULL_STACK ENGINEER
+
 About us:
 Our client is a venture backed, Series A Palo Alto startup developing a new method for physical access point authentication. Тhe technology unlocks spaces only when it identifies the person in front of it has access. To achieve this, they use facial detection and recognition, 3D sensing and artificial intelligence to enable highly secure and frictionless entry into physical locations.
 
